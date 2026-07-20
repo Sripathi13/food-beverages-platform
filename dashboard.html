@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 id="title"></h1>
+
+<div id="hotelPanel" class="dashboard">
+
+<div class="card">
+
+<h2>Donate Food</h2>
+
+<input id="hotelName" placeholder="Hotel Name">
+
+<select id="foodName">
+<option value="">Select Food Type</option>
+<option value="White Rice">White Rice</option>
+<option value="Main Course (Sambar / Curry)">Main Course[Ex:sambar,Curry]</option>
+<option value="Roast">Roast</option>
+<option value="chappathi">chappathi</option>
+<option value="paratto">paratto</option>
+<option value="IDLY">idly</option>
+<option value="dosa">dosa</option>
+<option value="pongal">pongal</option>
+<option value="puri">puri</option>
+<option value="briyani">briyani</option>
+<option value="idiyappam">idiyappam</option>
+<option value="upma">upma</option>
+<option value="varaity rice">varity Rice</option>
+</select>
+
+<input id="quantity" placeholder="Serves How Many Persons">
+
+<label>Food Expiry Time</label>
+<input id="expiryTime" type="datetime-local">
+<select id="am/pm">
+<option value="AM">AM</option>
+<option value="pm">PM</option>
+</select>
+<label>Food Location</label>
+<input id="locationLink" placeholder="Google Maps Link">
+
+<button onclick="openMap()">Open Maps</button>
+
+<button onclick="addFood()">Submit Donation</button>
+
+</div>
+
+<div class="card">
+<h2>Donation History</h2>
+<ul id="hotelHistory"></ul>
+</div>
+
+</div>
+
+
+<div id="ngoPanel" class="dashboard">
+
+<div class="card">
+
+<h2>Available Food</h2>
+
+<ul id="foodList"></ul>
+
+</div>
+
+</div>
+
+
+<div id="volunteerPanel" class="dashboard">
+
+<div class="card">
+
+<h2>Pickup Requests</h2>
+
+<ul id="requests"></ul>
+
+</div>
+
+</div>
+
+<br>
+
+<button onclick="logout()">Logout</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
